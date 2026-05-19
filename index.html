@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kayla Kasih Manullang</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<canvas id="flowerCanvas"></canvas>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-inner">
+
+    <h1 class="hero-title">Kayla Kasih Manullang</h1>
+
+    <div class="ornament">
+      <div class="ornament-line"></div>
+      <div class="ornament-dot"></div>
+      <div class="ornament-diamond"></div>
+      <div class="ornament-dot"></div>
+      <div class="ornament-line"></div>
+    </div>
+
+    <div class="photo-wrap">
+      <div class="photo-ring ring-outer"></div>
+      <div class="photo-ring ring-mid"></div>
+      <div class="photo-circle">
+        <img src="img/foto-utama.jpg" alt="Kayla Kasih Manullang" class="hero-photo"/>
+      </div>
+      <div class="photo-ring ring-inner"></div>
+    </div>
+
+    <div class="ornament">
+      <div class="ornament-line"></div>
+      <div class="ornament-dot"></div>
+      <div class="ornament-diamond"></div>
+      <div class="ornament-dot"></div>
+      <div class="ornament-line"></div>
+    </div>
+
+    <p class="hero-quote">
+      "Di antara banyak hal indah di dunia ini,<br/>
+      kamu adalah yang paling ingin aku jaga."
+    </p>
+    <span class="hero-sub">— dengan sepenuh hati, untukmu</span>
+
+    <div class="hero-btns">
+      <a href="#galeri" class="scroll-btn">Lihat Kenangan Kita ↓</a>
+      <button class="letter-btn" id="letterBtn">✉ Buka Surat Untukmu</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section class="gallery-section" id="galeri">
+  <div class="section-header">
+    <div class="ornament" style="justify-content:center;margin-bottom:1rem;">
+      <div class="ornament-line" style="max-width:100px;"></div>
+      <div class="ornament-dot"></div>
+      <div class="ornament-diamond"></div>
+      <div class="ornament-dot"></div>
+      <div class="ornament-line" style="max-width:100px;"></div>
+    </div>
+    <h2 class="section-title">Setiap Momen, Selalu Indah</h2>
+    <p class="section-sub">Tiga puluh alasan mengapa kamu tak pernah bisa pergi dari hatiku.</p>
+  </div>
+  <div class="gallery-grid" id="galleryGrid"></div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <p class="footer-title">Kayla Kasih Manullang</p>
+  <p class="footer-text">Dibuat dengan cinta yang tulus — hanya untukmu, selalu.</p>
+  <span class="footer-heart">♡</span>
+</footer>
+
+<!-- ===== MODAL SURAT CINTA ===== -->
+<div id="letterModal" class="letter-modal">
+  <div class="letter-backdrop"></div>
+  <div class="letter-wrap">
+
+    <!-- Amplop -->
+    <div class="envelope" id="envelope">
+      <div class="env-body">
+        <div class="env-flap" id="envFlap"></div>
+        <div class="env-heart">♡</div>
+      </div>
+    </div>
+
+    <!-- Surat -->
+    <div class="letter-paper" id="letterPaper">
+      <button class="letter-close" id="letterClose">✕</button>
+
+      <div class="letter-inner">
+        <div class="letter-ornament">
+          <span class="lo-line"></span>
+          <span class="lo-diamond"></span>
+          <span class="lo-line"></span>
+        </div>
+
+        <p class="letter-date">Untuk Kayla Kasih Manullang,</p>
+
+        <div class="letter-body">
+          <p>Kalau kamu membaca ini, aku ingin kamu tahu satu hal yang tidak selalu bisa aku ucapkan dengan lantang — bahwa mencintaimu adalah hal paling sungguh-sungguh yang pernah aku lakukan.</p>
+
+          <p>Bukan karena kamu sempurna. Tapi justru karena kamu nyata. Karena kamu punya caramu sendiri dalam tertawa, dalam diam, dalam marah, dan dalam sayang. Dan semua itu — <em>semuanya</em> — adalah kamu yang aku cintai.</p>
+
+          <p>Kamu tidak pernah tahu betapa banyak hal kecilmu yang aku simpan dalam ingatan. Cara kamu menunduk saat malu. Suara kamu waktu baru bangun tidur. Senyum kamu yang selalu datang duluan sebelum kata-kata.</p>
+
+          <p>Aku tidak tahu apa yang akan terjadi nanti. Tapi aku tahu satu hal — aku ingin menjalani setiap harinya bersamamu. Bukan karena aku harus, tapi karena bersamamu, bahkan hari yang paling biasa pun terasa seperti hadiah.</p>
+
+          <p>Terima kasih sudah ada. Terima kasih sudah memilih untuk ada di sini, bersamaku.</p>
+        </div>
+
+        <div class="letter-closing">
+          <p>Dengan seluruh hati,</p>
+          <p class="letter-sig">Yang selalu mencintaimu ♡</p>
+        </div>
+
+        <div class="letter-ornament" style="margin-top:1.5rem;">
+          <span class="lo-line"></span>
+          <span class="lo-diamond"></span>
+          <span class="lo-line"></span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
